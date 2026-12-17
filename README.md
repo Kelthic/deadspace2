@@ -17,4 +17,10 @@
 
 ![Markdown Divider](https://github.com/Kelthic/deadspace2/blob/main/images/md_divider.png)
 
+![FAQ Image](https://github.com/Kelthic/deadspace2/blob/main/images/faq.png)
+### ㅤㅤFrequently asked questions can be found on the [Wiki](https://github.com/Kelthic/deadspace2/wiki/Frequently-Asked-Questions-(Multiplayer))
+ㅤㅤㅤOr you can [click on this text](https://github.com/Kelthic/deadspace2/wiki/Frequently-Asked-Questions-(Multiplayer)) to go to the page
+
+![Markdown Divider](https://github.com/Kelthic/deadspace2/blob/main/images/md_divider.png)
+
 *The page will be updated and expanded as related projects are developed.*
