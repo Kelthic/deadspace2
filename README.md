@@ -1,6 +1,6 @@
 ![Repository Image](https://github.com/Kelthic/deadspace2/blob/main/images/deadspace2_poster.png?raw=true)
 ### ㅤㅤRepository for changelogs related to Dead Space 2 and its development
-ㅤㅤㅤThis will serve as a complete record of changes for projects belonging to me—a solo, enthusiastic developer.
+ㅤㅤㅤThis will serve as a complete record of changes for projects belonging to me as a solo, enthusiastic developer
 
 ![Markdown Divider](https://github.com/Kelthic/deadspace2/blob/main/images/md_divider.png)
 
