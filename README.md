@@ -13,7 +13,7 @@
 
 ![Discord Image](https://github.com/Kelthic/deadspace2/blob/main/images/discord_invite.png)
 ### ㅤㅤJoin to our[ Discord Server](https://discord.gg/thHVuwgwnR) to communicate with developer team and community
-ㅤㅤㅤWe have lot of interesting things inside, and both the community and the development team interact each other
+ㅤㅤㅤThere is lot of things inside and both the community and the development team interact each other
 
 ![Markdown Divider](https://github.com/Kelthic/deadspace2/blob/main/images/md_divider.png)
 
