@@ -6,7 +6,7 @@
 
 ![Changelogs Image](https://github.com/Kelthic/deadspace2/blob/main/images/changelog.png?raw=true)
 
-### ㅤㅤYou can find all changelog about multiplayer in Wiki
+### ㅤㅤYou can find all changelog about multiplayer in [Wiki](https://github.com/Kelthic/deadspace2/wiki)
 ㅤㅤㅤOr [click this text](https://github.com/Kelthic/deadspace2/wiki) to reach that page
 
 ![Markdown Divider](https://github.com/Kelthic/deadspace2/blob/main/images/md_divider.png)
